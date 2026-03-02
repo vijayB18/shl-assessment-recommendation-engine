@@ -1,0 +1,11 @@
+assessment_id,assessment_name,job_role,skills,industry,experience_level,assessment_type,duration_minutes,remote_support
+1,Data Science Cognitive Test,Data Scientist,Python Machine Learning Statistics,Technology,Mid,Cognitive,60,Yes
+2,Software Developer Technical Test,Software Engineer,Java Python DSA,Technology,Entry,Technical,90,Yes
+3,Advanced ML Assessment,Machine Learning Engineer,Deep Learning NLP Python,Technology,Senior,Technical,120,Yes
+4,Leadership Personality Inventory,Project Manager,Leadership Communication Strategy,Corporate,Senior,Personality,45,Yes
+5,Graduate Aptitude Test,Software Engineer,Problem Solving Aptitude,Technology,Entry,Cognitive,60,Yes
+6,Sales Competency Assessment,Sales Executive,Negotiation Communication CRM,Sales,Mid,Personality,40,Yes
+7,Cloud Engineering Test,Cloud Engineer,AWS Azure Networking Linux,Technology,Mid,Technical,90,Yes
+8,HR Behavioral Assessment,HR Manager,Communication Hiring Strategy,Corporate,Mid,Personality,50,Yes
+9,Data Analyst Skill Test,Data Analyst,SQL Excel Python Visualization,Technology,Entry,Technical,75,Yes
+10,Executive Leadership Assessment,Director,Leadership Decision Making Strategy,Corporate,Senior,Personality,60,Yes
